@@ -22,14 +22,14 @@ def _safe_short(text: str, *, limit: int = 140) -> str:
 
 def _version_callback(value: bool) -> None:
     if value:
-        print(f"openharness {__version__}")
+        print(f"prowlr {__version__}")
         raise typer.Exit()
 
 
 app = typer.Typer(
     name="openharness",
     help=(
-        "Oh my Harness! An AI-powered coding assistant.\n\n"
+        "Prowlr — an AI-powered security research assistant.\n\n"
         "Starts an interactive session by default, use -p/--print for non-interactive output."
     ),
     add_completion=False,

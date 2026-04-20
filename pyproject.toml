@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "prowlr-cli"
 version = "0.1.7"
-description = "Open-source Python port of Claude Code - an AI-powered CLI coding assistant"
+description = "Prowlr — an AI-powered security research assistant (downstream fork of OpenHarness)"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
