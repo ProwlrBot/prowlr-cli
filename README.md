@@ -1,3 +1,12 @@
+<!-- ─────────────────────────────────────────────────────────────
+     prowlr-cli — downstream rebrand of HKUDS/OpenHarness (MIT).
+     Maintained by kdairatchi <prowlr@proton.me> for ProwlrBot.
+     Upstream SHA at fork: 35fb12d5. See FORK_NOTICE.md.
+     This fork adds a bundled Prowlr bug-bounty plugin, scope/cost
+     guardrails, and hook stubs. The upstream README follows below
+     unchanged; run `prowlr` instead of `oh`/`ohmo` if you prefer.
+     ───────────────────────────────────────────────────────────── -->
+
 <h1 align="center">
   <img src="assets/logo.png" alt="OpenHarness" width="64" style="vertical-align: middle;">
   &nbsp;&nbsp;
